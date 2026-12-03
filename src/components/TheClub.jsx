@@ -79,7 +79,7 @@ export default function TheClub() {
             <p className="text-zinc-600 text-sm leading-relaxed max-w-sm font-normal">
               For your first class, start with guest booking in your browser. For regular visits, download CourtReserve, sign in or create your account, and connect to Pickleteo Paddle Club.
             </p>
-            <div className="flex flex-wrap justify-center gap-3 mt-6"><a className="action-primary" href="https://player.courtreserve.com/players/events/e-2275478">Book the free class</a><a className="action-outline" href="https://apps.apple.com/us/app/courtreserve/id1392556575">iPhone app</a><a className="action-outline" href="https://play.google.com/store/apps/details?id=com.courtreserve">Android app</a></div>
+            <div className="flex flex-wrap justify-center gap-3 mt-6"><a className="action-primary" href="https://app.courtreserve.com/Online/PublicBookings/17390/Landing">Book the free class</a><a className="action-outline" href="https://apps.apple.com/us/app/courtreserve/id1392556575">iPhone app</a><a className="action-outline" href="https://play.google.com/store/apps/details?id=com.courtreserve">Android app</a></div>
           </motion.div>
         </div>
       </section>

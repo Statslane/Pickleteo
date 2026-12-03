@@ -84,8 +84,8 @@ export function Home() {
               <span className="text-[#DDB764] text-xs font-semibold uppercase tracking-widest">01 · Try it</span>
               <h3 className="mt-4 text-2xl font-bold">Take the free class</h3>
               <p className="mt-3 text-white/85 leading-relaxed">Get comfortable with basic rules and the shots you’ll use in your first game. You can register as a guest.</p>
-              <p className="mt-4 mb-6 text-sm text-white/75">One hour · Equipment included<br />Check upcoming dates and availability.</p>
-              <a href="https://player.courtreserve.com/players/events/e-2275478" target="_blank" rel="noopener noreferrer" className="mt-auto inline-flex justify-center rounded-lg bg-[#DDB764] px-5 py-3 font-semibold text-[#0F5050] hover:bg-white transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Find a free beginner class</a>
+              <p className="mt-4 mb-6 text-sm text-white/75">One hour · Equipment included<br />Choose Explore Activities, open Categories, then pick Clinic / group lesson for current dates.</p>
+              <a href="https://app.courtreserve.com/Online/PublicBookings/17390/Landing" target="_blank" rel="noopener noreferrer" className="mt-auto inline-flex justify-center rounded-lg bg-[#DDB764] px-5 py-3 font-semibold text-[#0F5050] hover:bg-white transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Find a free beginner class</a>
             </li>
             <li className="rounded-2xl border border-[#0F5050]/15 bg-white p-7 sm:p-8 flex flex-col">
               <span className="text-[#0F5050] text-xs font-semibold uppercase tracking-widest">02 · Find your people</span>
